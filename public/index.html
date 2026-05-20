@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPEL???</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen">
+        <h1>Aim Trainer 67 </h1>
+        <p>Logga in för att spela och spara dina resultat</p>
+        <input type="text" id="username" placeholder="Användarnamn"><br>
+        <input type="password" id="password" placeholder="Lösenord"><br>
+        <button onclick="login()">Logga in</button>
+        <p id="message"></p>
+    </div>
+
+    <div id="game-screen">
+        <h2 id="welcome-text"></h2>
+        
+        <div class="stats-container">
+            <h3 class="stat-box">Poäng: <span id="score">0</span></h3>
+            <h3 class="stat-box">Tid kvar: <span id="time">30</span>s</h3>
+        </div>
+
+        <button id="start-btn" onclick="startGame()">Starta Omgång</button>
+        <button onclick="logout()">Logga ut</button>
+
+        <div id="game-arena">
+            <div id="target" onclick="hitTarget()"></div>
+        </div>
+    </div>
+
+    <script src="spel.js"></script>
+</body>
+</html>
